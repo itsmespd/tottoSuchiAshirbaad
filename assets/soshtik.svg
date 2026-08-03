@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 640"
+     width="512"
+     height="640">
+
+  <defs>
+    <style>
+      .main{
+        fill:none;
+        stroke:#C1121F;
+        stroke-width:26;
+        stroke-linecap:round;
+        stroke-linejoin:round;
+      }
+      .fill{
+        fill:#C1121F;
+      }
+    </style>
+  </defs>
+
+  <!-- Top auspicious circle -->
+  <circle class="fill" cx="256" cy="70" r="38"/>
+
+  <!-- Center stem -->
+  <path class="main"
+        d="M256 108
+           V260"/>
+
+  <!-- Top arms -->
+  <path class="main"
+        d="M256 135
+           H185
+           C160 135 145 120 145 98
+           C145 78 130 65 108 65"/>
+
+  <path class="main"
+        d="M256 135
+           H327
+           C352 135 367 120 367 98
+           C367 78 382 65 404 65"/>
+
+  <!-- Middle bar -->
+  <path class="main"
+        d="M155 230
+           H357"/>
+
+  <!-- Lower curved legs -->
+  <path class="main"
+        d="M155 230
+           C155 275 138 305 98 325"/>
+
+  <path class="main"
+        d="M357 230
+           C357 275 374 305 414 325"/>
+
+  <!-- Hanging ceremonial lines -->
+  <g stroke="#C1121F"
+     stroke-width="10"
+     stroke-linecap="round">
+
+      <line x1="105" y1="360" x2="105" y2="455"/>
+      <line x1="180" y1="360" x2="180" y2="505"/>
+      <line x1="256" y1="360" x2="256" y2="565"/>
+      <line x1="332" y1="360" x2="332" y2="505"/>
+      <line x1="407" y1="360" x2="407" y2="455"/>
+  </g>
+
+  <!-- Hanging dots -->
+  <g class="fill">
+      <circle cx="105" cy="360" r="15"/>
+      <circle cx="180" cy="360" r="18"/>
+      <circle cx="256" cy="360" r="22"/>
+      <circle cx="332" cy="360" r="18"/>
+      <circle cx="407" cy="360" r="15"/>
+
+      <circle cx="105" cy="470" r="15"/>
+      <circle cx="180" cy="520" r="18"/>
+      <circle cx="256" cy="585" r="22"/>
+      <circle cx="332" cy="520" r="18"/>
+      <circle cx="407" cy="470" r="15"/>
+  </g>
+
+</svg>

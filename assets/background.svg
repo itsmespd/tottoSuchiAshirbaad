@@ -1,0 +1,17 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#FFF7F0"/>
+  <path d="M0 220C243 196 430 149 624 149C818 149 1001 196 1600 163V1200H0V220Z" fill="#F6D9C7"/>
+  <path d="M0 702C210 660 419 635 640 635C861 635 1067 662 1600 724V1200H0V702Z" fill="#F1C1A4"/>
+  <circle cx="1242" cy="286" r="126" fill="#8F2D56" fill-opacity="0.16"/>
+  <circle cx="354" cy="920" r="182" fill="#D59F1F" fill-opacity="0.16"/>
+  <g opacity="0.7">
+    <path d="M480 270C503 229 540 209 579 209C615 209 647 231 667 270" stroke="#8F2D56" stroke-width="6" stroke-linecap="round"/>
+    <path d="M666 270C688 229 725 209 764 209C800 209 832 231 852 270" stroke="#8F2D56" stroke-width="6" stroke-linecap="round"/>
+    <path d="M768 270C792 228 827 209 868 209C903 209 935 231 955 270" stroke="#8F2D56" stroke-width="6" stroke-linecap="round"/>
+    <path d="M927 270C950 229 987 209 1026 209C1062 209 1094 231 1114 270" stroke="#8F2D56" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g opacity="0.65">
+    <path d="M311 852C334 813 371 794 410 794C446 794 478 816 498 852" stroke="#8F2D56" stroke-width="5" stroke-linecap="round"/>
+    <path d="M498 852C520 813 557 794 596 794C632 794 664 816 684 852" stroke="#8F2D56" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
