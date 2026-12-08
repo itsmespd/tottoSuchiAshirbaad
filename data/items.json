@@ -3,36 +3,42 @@
     "id": 1,
     "bn": "সাদা শাড়ি",
     "hi": "सफेद साड़ी",
-    "en": "White saree"
+    "en": "White saree",
+    "image": "assets/white-saree.jpg"
   },
   {
     "id": 2,
     "bn": "পুষ্পমালা",
     "hi": "फूलों की माला",
-    "en": "Garland"
+    "en": "Garland",
+    "image": "assets/garland.jpg"
   },
   {
     "id": 3,
     "bn": "মিষ্টি",
     "hi": "मीठी चीज़",
-    "en": "Sweet treats"
+    "en": "Sweet treats",
+    "image": "assets/sweet-treats.jpg"
   },
   {
     "id": 4,
     "bn": "আসবাবপত্র",
     "hi": "घर का सामान",
-    "en": "Household essentials"
+    "en": "Household essentials",
+    "image": "assets/household-essentials.jpg"
   },
   {
     "id": 5,
     "bn": "শান্তির উপহার",
     "hi": "शांति का उपहार",
-    "en": "Gift of peace"
+    "en": "Gift of peace",
+    "image": "assets/gift-of-peace.jpg"
   },
   {
     "id": 6,
     "bn": "সোনার উপস্থাপনা",
     "hi": "सुनहरी प्रस्तुति",
-    "en": "Golden presentation"
+    "en": "Golden presentation",
+    "image": "assets/golden-presentation.jpg"
   }
 ]
