@@ -1,44 +1,58 @@
 [
   {
     "id": 1,
-    "bn": "সাদা শাড়ি",
-    "hi": "सफेद साड़ी",
-    "en": "White saree",
-    "image": "assets/white-saree.jpg"
+    "bn": "শাড়ি",
+    "hi": "साड़ी",
+    "en": "Saree",
+    "image": "assets/Saree.jpg"
   },
   {
     "id": 2,
-    "bn": "পুষ্পমালা",
-    "hi": "फूलों की माला",
-    "en": "Garland",
-    "image": "assets/garland.jpg"
+    "bn": "পোশাক",
+    "hi": "पोशाकें",
+    "en": "Dresses",
+    "image": "assets/Dresses.jpg"
   },
   {
     "id": 3,
-    "bn": "মিষ্টি",
-    "hi": "मीठी चीज़",
-    "en": "Sweet treats",
-    "image": "assets/sweet-treats.jpg"
+    "bn": "প্রসাধনী",
+    "hi": "प्रसाधन सामग्री",
+    "en": "Cosmetics",
+    "image": "assets/Cosmetics.jpg"
   },
   {
     "id": 4,
-    "bn": "আসবাবপত্র",
-    "hi": "घर का सामान",
-    "en": "Household essentials",
-    "image": "assets/household-essentials.jpg"
+    "bn": "হালকা খাবার-দাবার",
+    "hi": "नाश्ते की चीजें",
+    "en": "Snacks",
+    "image": "assets/Snacks.jpg"
   },
   {
     "id": 5,
-    "bn": "শান্তির উপহার",
-    "hi": "शांति का उपहार",
-    "en": "Gift of peace",
-    "image": "assets/gift-of-peace.jpg"
+    "bn": "শুকনো ফল",
+    "hi": "सूखे मेवे",
+    "en": "Dry Fruits",
+    "image": "assets/DryFruits.jpg"
   },
   {
     "id": 6,
-    "bn": "সোনার উপস্থাপনা",
-    "hi": "सुनहरी प्रस्तुति",
-    "en": "Golden presentation",
-    "image": "assets/golden-presentation.jpg"
+    "bn": "পান সুপারি",
+    "hi": "पान सुपारी",
+    "en": "Paan Supari",
+    "image": "assets/Paan.jpg"
+  },
+  {
+    "id": 7,
+    "bn": "মিষ্টি ডালা",
+    "hi": "मिठाइयाँ",
+    "en": "Sweets",
+    "image": "assets/Sweets.jpg"
+  },
+  {
+    "id": 8,
+    "bn": "ফল ডালা",
+    "hi": "फलों की प्रस्तुति",
+    "en": "Fruits",
+    "image": "assets/Fruits.jpg"
   }
 ]
